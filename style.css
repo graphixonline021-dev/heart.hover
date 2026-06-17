@@ -1,0 +1,35 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.heart-icon{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.heart-icon div{
+    animation: beat 0.35s infinite;
+}
+.heart-icon div i {
+    color: red;
+    font-size: 380px;
+    animation: beat 0.7s infinite;
+}
+.button {
+    color: white;
+    font-size: 1000px;
+    width: 100px;
+    height: 290px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+button:hover{
+    background-color: blue
+
+}
+.heart-icon:hover{
+color: blue;
+    
+}
